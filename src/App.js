@@ -1,23 +1,17 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import TaskList from "./TaskList";
 
 function App() {
+  const myTasks = [
+    "Finish React assignment",
+    "Read about props & state",
+    "Practice Git & GitHub",
+    "Deploy app to Vercel"
+  ];
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <TaskList tasks={myTasks} />
     </div>
   );
 }
